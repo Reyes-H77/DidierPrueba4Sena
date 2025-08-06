@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 06-08-2025 a las 23:08:57
+-- Tiempo de generación: 06-08-2025 a las 23:45:10
 -- Versión del servidor: 11.5.2-MariaDB
 -- Versión de PHP: 8.2.12
 
@@ -56,7 +56,7 @@ INSERT INTO `compras` (`Placa`, `marca_moto`, `tipo_moto`, `modelo`, `precio`, `
 CREATE TABLE `propietarios` (
   `documento` int(12) NOT NULL,
   `nombre` text NOT NULL,
-  `telefono` int(12) NOT NULL,
+  `telefono` varchar(15) DEFAULT NULL,
   `correo` varchar(90) NOT NULL,
   `contrasena` varchar(10) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
@@ -66,10 +66,13 @@ CREATE TABLE `propietarios` (
 --
 
 INSERT INTO `propietarios` (`documento`, `nombre`, `telefono`, `correo`, `contrasena`) VALUES
-(111, 'andres', 310452, 'andres1@gmail.com', '12345678'),
-(222, 'Didier', 321409, 'didier@gmail.com', '12345678'),
-(4444, 'Cesar', 302260, 'cesar2@gmail.com', '12345678'),
-(123322, 'Maria', 314264, 'maria12@gmail.com', '12345678');
+(111, 'andres', '310452', 'andres1@gmail.com', '12345678'),
+(222, 'Didier', '321409', 'didier@gmail.com', '12345678'),
+(1212, 'david', '3103527239', 'david@gmail.com', '1234'),
+(3333, 'yuber', '3022609743', 'yuber@gmail.com', '1234'),
+(4444, 'Cesar', '302260', 'cesar2@gmail.com', '12345678'),
+(12312, 'yo', '32112', 'asd@gmail.com', '1234'),
+(123322, 'Maria', '314264', 'maria12@gmail.com', '12345678');
 
 --
 -- Índices para tablas volcadas

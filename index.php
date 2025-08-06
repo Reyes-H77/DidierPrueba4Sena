@@ -103,7 +103,7 @@ if (isset($_POST['btn1'])) {
                                 <div class="mb-4">
                                     <div class="form-outline mb-4">
                                         <label for="cargo" class="nav-link"> &nbsp;<strong>TELEFONO </strong></label>
-                                            <input type="text" id="t1" class="form-control Input" name="t1" maxlength="11" required>
+                                            <input type="tel" id="t1" class="form-control Input" name="t1" maxlength="11" required>
                                     </div>
                                 </div>
                             </div>
